@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f5;
+    color: #4b2e2e;
+  }
+  .header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(to right, #ffc0cb, #ffe4e1);
+    color: #4b2e2e;
+  }
+  .header h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+  .menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #f8c8dc;
+    margin: 0;
+    padding: 0;
+  }
+  .menu li a {
+    display: block;
+    padding: 15px 26px;
+    text-decoration: none;
+    color: #4b2e2e;
+    font-weight: bold;
+  }
+  .abot {
+    background-color: #ffe4e1;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: justify;
+  }
+  .project{
+    background-color: #ffe4e1;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: justify;
+
+  }
+  .cpy {
+    text-align: center;
+    color: #4b2e2e;
+    margin-top: 0px;
+    margin-bottom: 5px;
+  }
+  .socials {
+    text-align: center;
+    margin: 20px 5px;
+  }
+  
+  .socials a {
+    text-decoration: none;
+    color: #b03060;
+    font-weight: bold;
+    margin: 5px 10px;
+    padding: 8px 12px;
+    background-color: #ffe4e1;
+    border-radius: 5px;
+    
+   
+  }
+  .socials ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin-bottom: 10px;
+    
+  }
+  .profile-pic {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffe4e1;
+  }
